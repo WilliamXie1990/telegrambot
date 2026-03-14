@@ -13,7 +13,7 @@ from telethon.tl.types import Message
 
 # -------------------------- 配置区 --------------------------
 # 1. 从 my.telegram.org 获取你的 API 信息
-API_ID = 30405471  # 替换为你的 API_ID
+API_ID =   # 替换为你的 API_ID
 API_HASH = ""  # 替换为你的 API_HASH
 SESSION_NAME = "tg_safe_session"  # 会话文件名，不会封
 TARGET_CHAT = ""  # 监控的单一频道
